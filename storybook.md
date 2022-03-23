@@ -22,3 +22,27 @@ const Template = (args) => ({
 export const Primary = Template.bind({});
 Primary.args = { background: '#ff0', label: 'Button' };
 ```
+
+### Testing
+
+Interaction and unit testing are rolled into your story files
+```js
+// AccountForm.stories.js
+import { within, userEvent } from '@storybook/testing-library';
+import { expect } from '@storybook/jest';
+import { AccountForm } from './AccountForm';
+
+export default { component: AccountForm };
+
+export const VerificationSuccess = {
+  args: { passwordVerification: true },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await userEvent.type(canvas.getByTestId('email'), 'michael@chromatic.com');
+    await userEvent.type(canvas.getByTestId('password1'), 'k32904n£#1kjad');
+    await userEvent.type(canvas.getByTestId('password2'), 'k32904n£#1kjad');
+    await userEvent.click(canvas.getByTestId('submit'));
+    await expect(canvas.getByText('Everything is perfect. Your account is ready and we should probably get you started!')).toBeInTheDocument();
+  },
+};
+```
