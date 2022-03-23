@@ -1,5 +1,3 @@
-# Storybook
-
 An interface that allows us to develop and test components in isolation 
 
 ### Writing Stories
