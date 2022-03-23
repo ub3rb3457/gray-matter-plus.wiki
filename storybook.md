@@ -1,7 +1,13 @@
 An interface that allows us to develop and test components in isolation 
 
-### Writing Stories
+## Writing Stories
+
 When you create a component, you will also need to create a corresponding story file.  The file name is formatted using the component name, in upper camel case, followed by `.stories.js`
+
+### Component Story Format
+
+This is how we structure the stories within our '_stories_' file.  Using this outline we can define as many different stories about our component as we need 
+
 ```js
 // Button.stories.js
 //the component is loaded into the story
@@ -18,7 +24,7 @@ const Template = (args) => ({
   },
   template: '<Button v-bind="args" />',
 });
-//we can use named exports to create variations of the component, i.e. "stories" 
+//here's where we use named exports to create variations of the component, i.e. "stories" 
 export const Primary = Template.bind({});
 Primary.args = { background: '#ff0', label: 'Button' };
 ```
