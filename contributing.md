@@ -26,5 +26,10 @@ cd Gitmoji-Log-VSCode
 npm i -g vcse
 vsce package
 ```
-In VSCode, in the *Extensions* view, clicking the "3 dots" menu will allow you to install the extension<br>
-![image](https://user-images.githubusercontent.com/31402226/160168611-0eff50de-574b-4753-8bb4-cb2e4d4c1939.png)
+In VSCode, in the *Extensions* view<br>  
+![image](https://user-images.githubusercontent.com/31402226/160168916-2b6afd08-6a26-41a9-b9c0-87569102a272.png)<br>
+click the "3 dots" menu<br>
+![image](https://user-images.githubusercontent.com/31402226/160169332-89cbca94-802c-410c-bb6c-2ceaf3a4ca36.png)<br>
+and install the extension<br>
+![image](https://user-images.githubusercontent.com/31402226/160169405-df5c0c26-2a3b-4892-b25b-406ddcafafd4.png)<br>
+
